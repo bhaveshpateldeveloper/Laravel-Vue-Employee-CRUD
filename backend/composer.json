@@ -1,0 +1,8 @@
+{
+  "name": "acme/employees-api",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "laravel/framework": "12.43.1"
+  }
+}
